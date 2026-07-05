@@ -39,4 +39,3 @@ Expected output:
 ```
 Hello Tushar
 ```
-# grpc-demo
